@@ -26,7 +26,7 @@
                 <h3>Your signing place</h3>
                 {% if parl_recall_petition.signing_station.address %}
                     <p>
-                        {{ parl_recall_petition.signing_station.address.replace("\n", "<br>")|safe }}<br>
+                        {{ parl_recall_petition.signing_station.address|nl2br }}<br>
                         {{ parl_recall_petition.signing_station.postcode }}
                     </p>
                 {% else %}

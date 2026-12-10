@@ -4,7 +4,7 @@
     {% if date.date_data.polling_station.polling_station_known %}
         <p>
         <address>
-            {{ date.date_data.polling_station.station.properties.address.replace("\n", "<br>")|safe }}<br>
+            {{ date.date_data.polling_station.station.properties.address|nl2br }}<br>
             {{ date.date_data.polling_station.station.properties.postcode }}
         </address>
         </p>

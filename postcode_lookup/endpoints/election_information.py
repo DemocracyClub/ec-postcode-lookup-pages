@@ -1,5 +1,4 @@
 import functools
-import json
 import os
 
 from dc_api_client import (
@@ -24,13 +23,11 @@ async def base_postcode_form(request: Request, backend: BaseAPIClient = None):
         "index.html",
         context={
             "url_prefix": backend.URL_PREFIX,
-            "js_strings": json.dumps(
-                {
-                    "postcode_input_error_message": _(
-                        "Please enter a valid UK postcode, e.g., SW1A 1AA."
-                    )
-                }
-            ),
+            "js_strings": {
+                "postcode_input_error_message": _(
+                    "Please enter a valid UK postcode, e.g., SW1A 1AA."
+                )
+            },
         },
     )
 

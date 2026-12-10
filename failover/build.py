@@ -38,6 +38,7 @@ env = Environment(
     loader=FileSystemLoader([failover_templates_dir, templates_root]),
     undefined=ChainableUndefined,
     extensions=["jinja2.ext.i18n"],
+    autoescape=True,
 )
 env.globals["get_page_metadata"] = get_page_metadata
 env.globals["request"] = _StubRequest()

@@ -59,7 +59,7 @@
     <address>
         {% if org.name %}{{ org.name }}<br>{% endif %}
         {% if org.address %}
-            {{ org.address.replace("\n", "<br>")|safe }}<br>
+            {{ org.address|nl2br }}<br>
         {% endif %}
         {{ org.postcode }}
     </address>
