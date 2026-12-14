@@ -1,5 +1,4 @@
 import functools
-import json
 import os
 from urllib.parse import quote
 
@@ -71,13 +70,11 @@ async def base_postcode_form(request: Request, backend: BaseAPIClient = None):
         "electoral_services_team_search.html",
         context={
             "url_prefix": url_prefix,
-            "js_strings": json.dumps(
-                {
-                    "postcode_input_error_message": _(
-                        "Please enter a valid UK postcode, e.g., SW1A 1AA."
-                    )
-                }
-            ),
+            "js_strings": {
+                "postcode_input_error_message": _(
+                    "Please enter a valid UK postcode, e.g., SW1A 1AA."
+                )
+            },
         },
     )
 

@@ -16,7 +16,7 @@
       <p>
         <address>
           {{ station.name }}<br>
-          {{ station.address.replace("\n", "<br>")|safe }}<br>
+          {{ station.address|nl2br }}<br>
           {{ station.postcode }}
         </address>
       </p>
@@ -40,7 +40,7 @@
   <p>Vote at your assigned station on polling day</p>
   <p>
     <address>
-      {{ date.date_data.polling_station.station.properties.address.replace("\n", "<br>")|safe }}<br>
+      {{ date.date_data.polling_station.station.properties.address|nl2br }}<br>
       {{ date.date_data.polling_station.station.properties.postcode }}
     </address>
   </p>
@@ -59,7 +59,7 @@
       <summary>Your assigned station</summary>
       <p>
         <address>
-          {{ date.date_data.polling_station.station.properties.address.replace("\n", "<br>")|safe }}<br>
+          {{ date.date_data.polling_station.station.properties.address|nl2br }}<br>
           {{ date.date_data.polling_station.station.properties.postcode }}
         </address>
       </p>
@@ -74,7 +74,7 @@
       <p>
         <address>
           {{ station.name }}<br>
-          {{ station.address.replace("\n", "<br>")|safe }}<br>
+          {{ station.address|nl2br }}<br>
           {{ station.postcode }}
         </address>
       </p>

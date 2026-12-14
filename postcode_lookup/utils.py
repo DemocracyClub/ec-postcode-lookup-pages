@@ -297,6 +297,7 @@ def create_templates(locale: str) -> Jinja2Templates:
         loader=jinja2.FileSystemLoader(root / "templates"),
         extensions=["jinja2.ext.i18n"],
         undefined=ChainableUndefined,
+        autoescape=True,
     )
 
     env.filters["date_filter"] = date_format
